@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: #0f172a;
+    color: #e2e8f0;
+    line-height: 1.6;
+}
+
+header {
+    text-align: center;
+    padding: 4rem 1rem;
+    background: linear-gradient(90deg, #2563eb, #1e40af);
+}
+
+header h1 {
+    font-size: 2.5rem;
+}
+
+header h1 span {
+    color: #facc15;
+}
+
+header p {
+    margin-top: 1rem;
+    font-size: 1.2rem;
+}
+
+section {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+section h2 {
+    font-size: 1.8rem;
+    color: #facc15;
+    margin-bottom: 1rem;
+}
+
+.tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.tech-list :hover{
+        transition: 0.5s;
+        transform: scale(1.05);    
+}
+
+.tech-list span {
+    background-color: #1e293b;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+#contato ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    justify-content: center;
+}
+
+#contato a {
+    color: #facc15;
+    text-decoration: none;
+    font-size: 1.1rem;
+    transition: color 0.3s;
+}
+
+#contato a:hover {
+    color: #fff;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #1e293b;
+    font-size: 0.9rem;
+    margin-top: 13rem;
+}
